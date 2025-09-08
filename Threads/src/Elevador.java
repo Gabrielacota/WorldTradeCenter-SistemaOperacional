@@ -9,7 +9,7 @@ public class Elevador {
         Thread.sleep(1000); // simula tempo de deslocamento
         andarAtual = andar;
         System.out.println("Elevador chegou ao andar " + andarAtual);
-    }
+    } 
 
     public int getAndarAtual() {
         return andarAtual;
